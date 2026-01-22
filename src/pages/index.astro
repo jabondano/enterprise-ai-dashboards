@@ -1,0 +1,86 @@
+---
+import Layout from '../components/layout/Layout.astro';
+import MetricCard from '../components/cards/MetricCard';
+import BarChart from '../components/charts/BarChart';
+
+// Sample data - in production, load from JSON files or API
+const metrics = [
+  { title: 'Total Revenue', value: '$188,280', change: 9.2, changeLabel: 'vs last month' },
+  { title: 'Orders', value: '1,671', change: 8.3, changeLabel: 'vs last month' },
+  { title: 'Avg Order Value', value: '$112.68', change: 0.9, changeLabel: 'vs last month' },
+  { title: 'Conversion Rate', value: '3.4%', change: 6.25, changeLabel: 'vs last month' },
+];
+
+const salesData = [
+  { period: 'W01', revenue: 42350, target: 45000 },
+  { period: 'W02', revenue: 48920, target: 45000 },
+  { period: 'W03', revenue: 51340, target: 48000 },
+  { period: 'W04', revenue: 45670, target: 48000 },
+];
+---
+
+<Layout title="Overview">
+  <!-- Metrics Grid -->
+  <section class="mb-8">
+    <h2 class="text-lg font-semibold text-white mb-4">Key Metrics</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      {metrics.map((metric) => (
+        <MetricCard
+          client:load
+          title={metric.title}
+          value={metric.value}
+          change={metric.change}
+          changeLabel={metric.changeLabel}
+        />
+      ))}
+    </div>
+  </section>
+
+  <!-- Revenue Chart -->
+  <section class="mb-8">
+    <div class="bg-dark-card border border-dark-border rounded-lg p-6">
+      <h2 class="text-lg font-semibold text-white mb-4">Weekly Revenue</h2>
+      <BarChart
+        client:load
+        data={salesData}
+        xKey="period"
+        yKey="revenue"
+        yKey2="target"
+        color="#3b82f6"
+        color2="#374151"
+        height={320}
+        showLegend={true}
+        formatValue={(v) => `$${v.toLocaleString()}`}
+      />
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section>
+    <h2 class="text-lg font-semibold text-white mb-4">Quick Links</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <a
+        href="/sales/"
+        class="bg-dark-card border border-dark-border rounded-lg p-6 hover:border-primary-500/50 transition-colors"
+      >
+        <h3 class="text-white font-medium mb-2">Sales Dashboard</h3>
+        <p class="text-gray-400 text-sm">View detailed sales analytics and trends</p>
+      </a>
+      <a
+        href="/inventory/"
+        class="bg-dark-card border border-dark-border rounded-lg p-6 hover:border-primary-500/50 transition-colors"
+      >
+        <h3 class="text-white font-medium mb-2">Inventory</h3>
+        <p class="text-gray-400 text-sm">Monitor stock levels and alerts</p>
+      </a>
+      <a
+        href="https://github.com/jabondano/enterprise-ai-dashboards"
+        target="_blank"
+        class="bg-dark-card border border-dark-border rounded-lg p-6 hover:border-primary-500/50 transition-colors"
+      >
+        <h3 class="text-white font-medium mb-2">Documentation</h3>
+        <p class="text-gray-400 text-sm">View the source code and docs on GitHub</p>
+      </a>
+    </div>
+  </section>
+</Layout>

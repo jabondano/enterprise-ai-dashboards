@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Total Revenue",
+    "value": 188280,
+    "previousValue": 172350,
+    "change": 15930,
+    "changePercent": 9.2,
+    "unit": "currency",
+    "trend": "up"
+  },
+  {
+    "label": "Orders",
+    "value": 1671,
+    "previousValue": 1543,
+    "change": 128,
+    "changePercent": 8.3,
+    "unit": "number",
+    "trend": "up"
+  },
+  {
+    "label": "Average Order Value",
+    "value": 112.68,
+    "previousValue": 111.72,
+    "change": 0.96,
+    "changePercent": 0.9,
+    "unit": "currency",
+    "trend": "flat"
+  },
+  {
+    "label": "Conversion Rate",
+    "value": 3.4,
+    "previousValue": 3.2,
+    "change": 0.2,
+    "changePercent": 6.25,
+    "unit": "percent",
+    "trend": "up"
+  }
+]

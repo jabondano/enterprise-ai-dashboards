@@ -1,0 +1,38 @@
+[
+  {
+    "period": "2026-W01",
+    "revenue": 42350,
+    "orders": 385,
+    "aov": 110,
+    "units": 412,
+    "previousRevenue": 38200,
+    "target": 45000
+  },
+  {
+    "period": "2026-W02",
+    "revenue": 48920,
+    "orders": 432,
+    "aov": 113,
+    "units": 468,
+    "previousRevenue": 42350,
+    "target": 45000
+  },
+  {
+    "period": "2026-W03",
+    "revenue": 51340,
+    "orders": 456,
+    "aov": 112,
+    "units": 489,
+    "previousRevenue": 48920,
+    "target": 48000
+  },
+  {
+    "period": "2026-W04",
+    "revenue": 45670,
+    "orders": 398,
+    "aov": 115,
+    "units": 421,
+    "previousRevenue": 51340,
+    "target": 48000
+  }
+]

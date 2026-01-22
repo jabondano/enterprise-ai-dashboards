@@ -1,0 +1,44 @@
+{
+  "name": "enterprise-ai-dashboards",
+  "version": "1.0.0",
+  "description": "Open-source starter kit for building AI-powered business dashboards",
+  "author": "Joaquin Abondano <jabondano@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jabondano/enterprise-ai-dashboards.git"
+  },
+  "keywords": [
+    "dashboard",
+    "astro",
+    "react",
+    "recharts",
+    "enterprise",
+    "ai",
+    "mcp",
+    "claude"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.0",
+    "@astrojs/react": "^4.2.0",
+    "@astrojs/tailwind": "^6.0.0",
+    "astro": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}

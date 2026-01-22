@@ -1,0 +1,62 @@
+[
+  {
+    "sku": "PRD-001",
+    "name": "Premium Widget Pro",
+    "category": "Electronics",
+    "quantity": 245,
+    "available": 220,
+    "reserved": 25,
+    "reorderPoint": 50,
+    "status": "healthy"
+  },
+  {
+    "sku": "PRD-002",
+    "name": "Standard Widget",
+    "category": "Electronics",
+    "quantity": 42,
+    "available": 35,
+    "reserved": 7,
+    "reorderPoint": 50,
+    "status": "low"
+  },
+  {
+    "sku": "PRD-003",
+    "name": "Economy Widget",
+    "category": "Electronics",
+    "quantity": 12,
+    "available": 8,
+    "reserved": 4,
+    "reorderPoint": 30,
+    "status": "critical"
+  },
+  {
+    "sku": "ACC-001",
+    "name": "Widget Charger",
+    "category": "Accessories",
+    "quantity": 180,
+    "available": 175,
+    "reserved": 5,
+    "reorderPoint": 40,
+    "status": "healthy"
+  },
+  {
+    "sku": "ACC-002",
+    "name": "Widget Case",
+    "category": "Accessories",
+    "quantity": 320,
+    "available": 310,
+    "reserved": 10,
+    "reorderPoint": 75,
+    "status": "healthy"
+  },
+  {
+    "sku": "ACC-003",
+    "name": "Widget Stand",
+    "category": "Accessories",
+    "quantity": 0,
+    "available": 0,
+    "reserved": 0,
+    "reorderPoint": 25,
+    "status": "out"
+  }
+]
